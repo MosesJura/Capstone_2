@@ -37,8 +37,8 @@ At least **two Matplotlib charts** are included:
 - Territory
 - 
 ## Recommendation
-> Focus
-> 
+> In Jupyter Notebook, In capstone 2 repository.
+
 ## Video Demonstration
 
 **10-minute video walkthrough:** [Insert link ]
