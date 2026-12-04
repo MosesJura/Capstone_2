@@ -41,7 +41,7 @@ At least **two Matplotlib charts** are included:
 
 ## Video Demonstration
 
-**10-minute video walkthrough:** [Insert link ]
+**10-minute video presentation walkthrough:** https://drive.google.com/file/d/1w2u36TNmWxpYNLg4mkI6pPTRDT68cHx6/view?usp=sharing 
 
 The video covers the project setup, analysis steps, visualizations, key findings, and recommendations.
 
